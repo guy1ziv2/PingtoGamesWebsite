@@ -3,7 +3,7 @@ import { HtmlBasePlugin } from "@11ty/eleventy";
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin, {
 		// The base URL: defaults to Path Prefix
-		baseHref: eleventyConfig.pathPrefix,
+		baseHref: "/PingtoGamesWebsite/",
 
 		// But you could use a full URL here too:
 		// baseHref: "http://example.com/"
