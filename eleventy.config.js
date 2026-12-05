@@ -1,4 +1,7 @@
+import { HtmlBasePlugin } from "@11ty/eleventy";
+
 export default function (eleventyConfig) {
+  eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addWatchTarget("src/assets");
 
@@ -47,8 +50,3 @@ export default function (eleventyConfig) {
   };
 }
 
-import { HtmlBasePlugin } from "@11ty/eleventy";
-
-export default function (eleventyConfig) {
-	eleventyConfig.addPlugin(HtmlBasePlugin);
-}
