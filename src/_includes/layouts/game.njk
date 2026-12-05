@@ -1,0 +1,18 @@
+<article class="detail-page">
+  <div class="detail-hero">
+    <div class="detail-copy">
+      <a class="back-link" href="/games/">← All games</a>
+      <p class="eyebrow">{{ category or "Published game" }}</p>
+      <h1>{{ title }}</h1>
+      {% if subtitle %}<p class="detail-subtitle">{{ subtitle }}</p>{% endif %}
+      <div class="meta-row">
+        {% if players %}<span>{{ players }}</span>{% endif %}
+        {% if time %}<span>{{ time }}</span>{% endif %}
+        {% if age %}<span>{{ age }}</span>{% endif %}
+      </div>
+    </div>
+    <img class="detail-image" src="{{ cover or '/assets/images/game-placeholder.svg' }}" alt="Placeholder artwork for {{ title }}">
+  </div>
+  <div class="prose detail-prose">{{ content | safe }}</div>
+  <div class="detail-cta"><h2>Curious about this game?</h2><a class="text-link" href="/contact/">Let's talk about it ↗</a></div>
+</article>

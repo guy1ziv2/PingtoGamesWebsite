@@ -1,0 +1,23 @@
+{
+  "name": "Alex Morgan",
+  "role": "Independent tabletop game designer",
+  "tagline": "I create playful worlds, clever systems and memorable moments around the table.",
+  "intro": "Hello, I'm Alex \u2014 a tabletop game designer who loves turning simple ideas into games people want to play again.",
+  "email": "hello@example.com",
+  "location": "Based in Somewhere, working everywhere",
+  "copyright": "2026",
+  "socials": [
+    {
+      "label": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/"
+    }
+  ]
+}

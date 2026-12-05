@@ -1,0 +1,18 @@
+<footer class="site-footer">
+  <div class="footer-top">
+    <div>
+      <p class="eyebrow">Have a project in mind?</p>
+      <h2>Let's make something<br><span class="accent-text">playful.</span></h2>
+    </div>
+    <a class="button button-light" href="/contact/">Get in touch <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="footer-bottom">
+    <span>© {{ site.copyright }} {{ site.name }}</span>
+    <div class="social-links">
+      {% for social in site.socials %}
+        <a href="{{ social.url }}" target="_blank" rel="noopener noreferrer">{{ social.label }} ↗</a>
+      {% endfor %}
+    </div>
+    <a href="#main-content">Back to top ↑</a>
+  </div>
+</footer>

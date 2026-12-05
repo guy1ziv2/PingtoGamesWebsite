@@ -1,0 +1,18 @@
+---
+layout: layouts/base.njk
+title: Blog
+description: Notes on game design, creativity and play.
+permalink: /blog/index.html
+---
+<section class="page-intro section-wrap">
+  <p class="eyebrow">Notes from the table</p><h1>The notebook<span class="accent-text">.</span></h1>
+  <p class="intro-large">Occasional thoughts on game design, creative process, playtesting and the things that inspire me.</p>
+</section>
+<section class="section-wrap blog-index-list">
+  {% for post in collections.posts %}
+    <a class="blog-card" href="{{ post.url }}">
+      {% if post.data.cover %}<img src="{{ post.data.cover }}" alt="">{% else %}<div class="blog-card-art">✳</div>{% endif %}
+      <div><p class="eyebrow">{{ post.data.category }} · {{ post.date | dateDisplay }}</p><h2>{{ post.data.title }}</h2><p>{{ post.data.summary }}</p><span class="text-link">Read article ↗</span></div>
+    </a>
+  {% endfor %}
+</section>

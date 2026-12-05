@@ -1,0 +1,10 @@
+<article class="post-page">
+  <a class="back-link" href="/blog/">← All articles</a>
+  <header class="post-header">
+    <p class="eyebrow">{{ category or "Notes from the table" }} · {{ page.date | dateDisplay }}</p>
+    <h1>{{ title }}</h1>
+    {% if summary %}<p class="detail-subtitle">{{ summary }}</p>{% endif %}
+  </header>
+  {% if cover %}<img class="post-cover" src="{{ cover }}" alt="Illustration for {{ title }}">{% endif %}
+  <div class="prose">{{ content | safe }}</div>
+</article>

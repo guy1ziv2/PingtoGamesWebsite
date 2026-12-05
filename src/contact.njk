@@ -1,0 +1,10 @@
+---
+layout: layouts/base.njk
+title: Contact
+description: Get in touch about a game design project or collaboration.
+permalink: /contact/index.html
+---
+<section class="contact-page section-wrap">
+  <div><p class="eyebrow">The first move is yours</p><h1>Let's make<br>something <span class="accent-text">great.</span></h1><p class="intro-large">Have a publishing opportunity, a project in mind, or simply want to talk games? Drop me a line.</p></div>
+  <div class="contact-panel"><p class="eyebrow">Email is best</p><a class="email-link" href="mailto:{{ site.email }}">{{ site.email }} ↗</a><div class="contact-divider"></div><p class="eyebrow">Find me elsewhere</p>{% for social in site.socials %}<a class="social-row" href="{{ social.url }}" target="_blank" rel="noopener noreferrer">{{ social.label }} <span>↗</span></a>{% endfor %}</div>
+</section>

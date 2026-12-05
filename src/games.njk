@@ -1,0 +1,19 @@
+---
+layout: layouts/base.njk
+title: Games
+description: Published tabletop games designed by Alex Morgan.
+permalink: /games/index.html
+---
+<section class="page-intro section-wrap">
+  <p class="eyebrow">Out in the world</p><h1>Published games<span class="accent-text">.</span></h1>
+  <p class="intro-large">A selection of games I've helped bring to the table. Each one began as a small idea and grew through play, feedback and collaboration.</p>
+</section>
+<section class="section-wrap catalogue-grid">
+  {% for game in collections.games %}
+    <a class="work-card" href="{{ game.url }}">
+      <div class="card-image"><img src="{{ game.data.cover or '/assets/images/game-placeholder.svg' }}" alt=""></div>
+      <div class="card-info"><div><h2>{{ game.data.title }}</h2><p>{{ game.data.summary }}</p></div><span class="card-arrow">↗</span></div>
+      <div class="card-meta">{{ game.data.category }} · {{ game.data.year }}{% if game.data.players %} · {{ game.data.players }}{% endif %}</div>
+    </a>
+  {% endfor %}
+</section>

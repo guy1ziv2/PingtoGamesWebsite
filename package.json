@@ -1,0 +1,16 @@
+{
+  "name": "tabletop-designer-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An Eleventy portfolio starter for a tabletop game designer.",
+"scripts": {
+  "start": "eleventy --serve",
+  "build": "eleventy",
+  "build-ghpages": "eleventy",
+  "clean": "node -e \"import('node:fs').then(fs => fs.rmSync('_site', { recursive: true, force: true }))\""
+},
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  },
+  "type": "module"
+}

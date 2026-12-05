@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-label="Abstract placeholder board game artwork">
+  <rect width="900" height="650" fill="#b9d8e9"/>
+  <circle cx="710" cy="150" r="115" fill="#f5d85c"/>
+  <path d="M0 500 Q220 370 420 510 T900 470 V650 H0Z" fill="#c8d7a5"/>
+  <g transform="translate(250 125) rotate(-9 180 220)">
+    <rect x="0" y="0" width="360" height="430" rx="28" fill="#20211f"/>
+    <rect x="13" y="13" width="334" height="404" rx="20" fill="#fff9e9"/>
+    <circle cx="180" cy="205" r="112" fill="#f16b45"/>
+    <path d="M180 90 L205 175 L295 180 L225 235 L250 325 L180 270 L110 325 L135 235 L65 180 L155 175Z" fill="#f5d85c"/>
+    <text x="180" y="385" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#20211f">YOUR GAME</text>
+  </g>
+  <text x="50" y="590" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="4" fill="#20211f">IMAGE PLACEHOLDER</text>
+</svg>
