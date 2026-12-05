@@ -1,26 +1,59 @@
 ---
 layout: layouts/base.njk
 title: Prototypes
-description: Tabletop game prototypes looking for a publishing partner.
+description: A selection of tabletop game prototypes available for publishing and collaboration.
 permalink: /prototypes/index.html
 ---
-<section class="page-intro section-wrap">
-  <p class="eyebrow">Work in progress</p><h1>Prototypes looking<br>for a home<span class="accent-text">.</span></h1>
-  <p class="intro-large">These games are ready to meet their next collaborator. Browse the concepts and get in touch if something sparks your interest.</p>
+<section class="page-intro section-wrap prototype-intro">
+  <p class="eyebrow">Work in progress</p>
+  <h1>Games in the making<span class="accent-text">.</span></h1>
+  <p class="intro-large">A selection of original tabletop game designs at various stages of development. Explore the ideas, watch pitch videos and download the rules.</p>
 </section>
-<section class="section-wrap prototype-list">
+
+<section class="section-wrap prototype-list" aria-label="Game prototypes">
   {% for game in collections.prototypes %}
-    <article class="prototype-card">
-      <a class="prototype-image" href="{{ game.url }}"><img src="{{ game.data.cover or '/assets/images/game-placeholder.svg' }}" alt=""></a>
-      <div class="prototype-copy">
-        <p class="eyebrow">{{ game.data.status or "Seeking publisher" }}</p>
-        <h2><a href="{{ game.url }}">{{ game.data.title }}</a></h2>
-        {% if game.data.subtitle %}<h3>{{ game.data.subtitle }}</h3>{% endif %}
-        <p>{{ game.data.summary }}</p>
-        <div class="meta-row">{% if game.data.players %}<span>{{ game.data.players }}</span>{% endif %}{% if game.data.time %}<span>{{ game.data.time }}</span>{% endif %}{% if game.data.category %}<span>{{ game.data.category }}</span>{% endif %}</div>
-        <a class="text-link" href="{{ game.url }}">Explore this prototype ↗</a>
+    <article class="prototype-entry">
+      <div class="prototype-entry-main">
+        <div class="prototype-entry-copy">
+          <h2>{{ game.data.title }}</h2>
+          {% if game.data.subtitle %}<h3>{{ game.data.subtitle }}</h3>{% endif %}
+          <div class="prototype-description">{{ game.data.summary | safe }}</div>
+
+          {% if game.data.resources and game.data.resources.length %}
+            <nav class="prototype-resources" aria-label="{{ game.data.title }} resources">
+              {% for resource in game.data.resources %}
+                <a href="{{ resource.url }}" target="_blank" rel="noopener noreferrer">
+                  {% if resource.icon %}<span class="resource-icon" aria-hidden="true">{{ resource.icon }}</span>{% endif %}
+                  <span>{{ resource.label }}</span>
+                  <span class="resource-arrow" aria-hidden="true">↗</span>
+                </a>
+              {% endfor %}
+            </nav>
+          {% endif %}
+        </div>
+
+        <aside class="prototype-entry-aside">
+          {% if game.data.cover %}
+            <img class="prototype-thumb" src="{{ game.data.cover }}" alt="{{ game.data.coverAlt or (game.data.title + ' prototype') }}" loading="lazy">
+          {% else %}
+            <div class="prototype-thumb prototype-thumb-empty" aria-hidden="true">{{ game.data.title }}</div>
+          {% endif %}
+          <div class="prototype-facts">
+            {% if game.data.players %}<span><span class="fact-icon" aria-hidden="true">♟</span>{{ game.data.players }}</span>{% endif %}
+            {% if game.data.time %}<span><span class="fact-icon" aria-hidden="true">◷</span>{{ game.data.time }}</span>{% endif %}
+            {% if game.data.category %}<span><span class="fact-icon" aria-hidden="true">◆</span>{{ game.data.category }}</span>{% endif %}
+          </div>
+        </aside>
       </div>
     </article>
   {% endfor %}
 </section>
-<section class="section-wrap simple-cta"><p class="eyebrow">Something catch your eye?</p><h2>Let's talk about making it real.</h2><a class="button button-dark" href="/contact/">Contact me ↗</a></section>
+
+<section class="section-wrap prototype-cta">
+  <div>
+    <p class="eyebrow">Have a project in mind?</p>
+    <h2>Got you interested?</h2>
+    <p>I'd love to hear from publishers, fellow designers and potential collaborators.</p>
+  </div>
+  <a class="button button-dark" href="/contact/">Get in touch <span aria-hidden="true">↗</span></a>
+</section>
