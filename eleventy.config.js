@@ -1,17 +1,7 @@
 import { HtmlBasePlugin } from "@11ty/eleventy";
 
 export default function (eleventyConfig) {
-  eleventyConfig.addPlugin(HtmlBasePlugin, {
-		// The base URL: defaults to Path Prefix
-		baseHref: "/PingtoGamesWebsite/",
-
-		// But you could use a full URL here too:
-		// baseHref: "http://example.com/"
-
-		// Comma separated list of output file extensions to apply
-		// our transform to. Use `false` to opt-out of the transform.
-		extensions: "html",
-	});
+  eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addWatchTarget("src/assets");
 
