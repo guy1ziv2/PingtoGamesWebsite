@@ -1,18 +1,77 @@
-<article class="detail-page">
-  <div class="detail-hero">
-    <div class="detail-copy">
-      <a class="back-link" href="/games/">← All games</a>
-      <p class="eyebrow">{{ category or "Published game" }}</p>
+<article class="published-game-page">
+  <header class="published-game-hero">
+    <div class="published-game-copy">
+      <a class="back-link" href="/games/">← All published games</a>
+      <p class="eyebrow">{{ category or "Published game" }}{% if year %} · {{ year }}{% endif %}</p>
       <h1>{{ title }}</h1>
-      {% if subtitle %}<p class="detail-subtitle">{{ subtitle }}</p>{% endif %}
-      <div class="meta-row">
-        {% if players %}<span>{{ players }}</span>{% endif %}
-        {% if time %}<span>{{ time }}</span>{% endif %}
-        {% if age %}<span>{{ age }}</span>{% endif %}
+      {% if subtitle %}<p class="published-game-tagline">{{ subtitle }}</p>{% endif %}
+      {% if summary %}<p class="published-game-intro">{{ summary }}</p>{% endif %}
+      <div class="published-game-facts" aria-label="Game information">
+        {% if players %}<span><b>Players</b>{{ players }}</span>{% endif %}
+        {% if time %}<span><b>Playing time</b>{{ time }}</span>{% endif %}
+        {% if age %}<span><b>Age</b>{{ age }}</span>{% endif %}
       </div>
     </div>
-    <img class="detail-image" src="{{ cover or '/assets/images/game-placeholder.svg' }}" alt="Placeholder artwork for {{ title }}">
-  </div>
-  <div class="prose detail-prose">{{ content | safe }}</div>
-  <div class="detail-cta"><h2>Curious about this game?</h2><a class="text-link" href="/contact/">Let's talk about it ↗</a></div>
+    <figure class="published-game-cover">
+      <img src="{{ cover or '/assets/images/game-placeholder.svg' }}" alt="{{ coverAlt or (title + ' box cover') }}">
+    </figure>
+  </header>
+
+  {% if designer or artist or publisher %}
+    <section class="published-game-credits" aria-label="Game credits">
+      {% if designer %}<div><span>Designed by</span><strong>{{ designer }}</strong></div>{% endif %}
+      {% if artist %}<div><span>Illustrated by</span><strong>{{ artist }}</strong></div>{% endif %}
+      {% if publisher %}<div><span>Published by</span><strong>{{ publisher }}</strong></div>{% endif %}
+    </section>
+  {% endif %}
+
+  {% if links and links.length %}
+    <nav class="published-game-links" aria-label="Find the game">
+      {% for link in links %}
+        <a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">
+          {% if link.icon %}<span aria-hidden="true">{{ link.icon }}</span>{% endif %}{{ link.label }} <span aria-hidden="true">↗</span>
+        </a>
+      {% endfor %}
+    </nav>
+  {% endif %}
+
+  {% if overview %}
+    <section class="published-game-overview">
+      <p class="eyebrow">The game</p>
+      <div class="prose"><p>{{ overview }}</p></div>
+    </section>
+  {% endif %}
+
+  {% if gallery and gallery.length %}
+    <section class="published-game-gallery" aria-label="Game photographs">
+      {% for image in gallery %}
+        <figure><img src="{{ image.src }}" alt="{{ image.alt or (title + ' gameplay photograph') }}" loading="lazy"></figure>
+      {% endfor %}
+    </section>
+  {% endif %}
+
+  {% if videoEmbed %}
+    <section class="published-game-video" aria-label="Game video">
+      <div class="published-game-video-frame">
+        <iframe src="{{ videoEmbed }}" title="{{ videoTitle or (title + ' video') }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </section>
+  {% endif %}
+
+  {% if content %}
+    <section class="published-game-story">
+      <div class="published-game-story-heading">
+        <p class="eyebrow">Behind the design</p>
+        <h2>{{ storyHeading or "The story behind the game" }}</h2>
+      </div>
+      <div class="prose">{{ content | safe }}</div>
+    </section>
+  {% endif %}
+
+  <footer class="published-game-cta">
+    <p class="eyebrow">Want to know more?</p>
+    <h2>Let's get this game to the table.</h2>
+    <a class="button button-dark" href="/contact/">Get in touch <span aria-hidden="true">↗</span></a>
+    <a class="published-game-back" href="/games/">← Back to all published games</a>
+  </footer>
 </article>

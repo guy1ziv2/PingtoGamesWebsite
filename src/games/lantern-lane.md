@@ -10,6 +10,18 @@ age: "10+"
 cover: "/assets/images/game-placeholder.svg"
 summary: "Connect pathways through a lively village, gathering visitors and creating the most welcoming neighbourhood."
 permalink: "/games/lantern-lane/"
+designer: "Designer name"
+artist: "Illustrator name"
+publisher: "Publisher name"
+overview: "A short introduction to the game."
+links:
+  - label: "BoardGameGeek"
+    url: "https://boardgamegeek.com/..."
+    icon: "↗"
+gallery:
+  - src: "/assets/games/my-game/photo-1.jpg"
+    alt: "The game on the table"
+videoEmbed: "https://www.youtube-nocookie.com/embed/VIDEO_ID"
 ---
 ## The idea
 
