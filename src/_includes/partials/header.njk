@@ -1,11 +1,17 @@
 <header class="site-header">
   <div class="header-inner">
-    <a class="wordmark" href="/" aria-label="{{ site.name }} home">{{ site.name }}<span class="wordmark-dot">.</span></a>
+    {% if site.logo %}
+      <a class="site-logo" href="/" aria-label="{{ site.name }} home">
+        <img src="{{ site.logo }}" alt="{{ site.name }}" class="logo">
+      </a>
+    {% else %}
+      <a class="wordmark" href="/" aria-label="{{ site.name }} home">{{ site.name }}<span class="wordmark-dot">.</span></a>
+    {% endif %}
     <nav class="main-nav" aria-label="Main navigation">
       <a href="/about/">About</a>
-      <a href="/games/">Games</a>
+      {#<a href="/games/">Games</a>#}
       <a href="/prototypes/">Prototypes</a>
-      <a href="/blog/">Blog</a>
+      {#<a href="/blog/">Blog</a>#}
       <a class="nav-contact" href="/contact/">Contact <span aria-hidden="true">↗</span></a>
     </nav>
   </div>

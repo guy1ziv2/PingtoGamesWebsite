@@ -33,14 +33,11 @@ permalink: /prototypes/index.html
         </div>
 
         <aside class="prototype-entry-aside">
-          {% if game.data.cover %}
-            <img class="prototype-thumb" src="{{ game.data.cover }}" alt="{{ game.data.coverAlt or (game.data.title + ' prototype') }}" loading="lazy">
-          {% else %}
-            <div class="prototype-thumb prototype-thumb-empty" aria-hidden="true">{{ game.data.title }}</div>
-          {% endif %}
+          <img class="prototype-thumb" src="{{ game.data.cover or '/assets/images/game-placeholder.svg' }}" alt="{{ game.data.coverAlt or (game.data.title + ' prototype') }}" loading="lazy">
           <div class="prototype-facts">
             {% if game.data.players %}<span><span class="fact-icon" aria-hidden="true">♟</span>{{ game.data.players }}</span>{% endif %}
             {% if game.data.time %}<span><span class="fact-icon" aria-hidden="true">◷</span>{{ game.data.time }}</span>{% endif %}
+            {% if game.data.age %}<span><span class="fact-icon" aria-hidden="true">🎂</span>{{ game.data.age }}</span>{% endif %}
             {% if game.data.category %}<span><span class="fact-icon" aria-hidden="true">◆</span>{{ game.data.category }}</span>{% endif %}
           </div>
         </aside>

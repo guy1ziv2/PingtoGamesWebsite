@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 title: Home
-description: The portfolio of an independent tabletop game designer.
+description: Website for Pingto Games.
 ---
 <section class="home-hero section-wrap">
   <div class="hero-copy">
@@ -19,7 +19,7 @@ description: The portfolio of an independent tabletop game designer.
     <div class="art-orbit"></div><div class="art-caption">Good games<br>bring us together.</div>
   </div>
 </section>
-
+{#
 <section class="section-wrap featured-section">
   <div class="section-heading">
     <div><p class="eyebrow">A few table favourites</p><h2>Recently published</h2></div>
@@ -37,16 +37,16 @@ description: The portfolio of an independent tabletop game designer.
     {% endfor %}
   </div>
 </section>
-
+#}
 <section class="prototype-band">
   <div class="section-wrap prototype-band-inner">
-    <div><p class="eyebrow">The next big thing?</p><h2>Some ideas are ready<br>for their next adventure.</h2><p>Take a look at the prototypes currently looking for a publishing partner.</p></div>
+    <div><p class="eyebrow">The next big thing?</p><h2>Some of my games are ready<br>for their <span class="accent-text">next adventure.</span></h2><p>Take a look at the prototypes currently looking for a publishing partner.</p></div>
     <a class="button button-light" href="/prototypes/">Meet the prototypes <span aria-hidden="true">↗</span></a>
     <span class="band-doodle" aria-hidden="true">✳</span>
   </div>
 </section>
 
-<section class="section-wrap blog-preview">
+{#<section class="section-wrap blog-preview">
   <div class="section-heading"><div><p class="eyebrow">Thoughts, process & play</p><h2>From the notebook</h2></div><a class="text-link" href="/blog/">All articles ↗</a></div>
   <div class="post-list">
     {% for post in collections.posts %}
@@ -55,4 +55,4 @@ description: The portfolio of an independent tabletop game designer.
       {% endif %}
     {% endfor %}
   </div>
-</section>
+</section>#}
