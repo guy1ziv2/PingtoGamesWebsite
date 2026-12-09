@@ -7,7 +7,7 @@ time: "20 minutes"
 status: "Seeking publisher"
 age: "10+"
 order: 4
-cover: "/assets/prototypes/portals/cover.jpg"
+cover: "/assets/prototypes/portals/cover.jpeg"
 summary: "Escape a bizarre, space-bending underground facility. Use Portals to move across each “Level” and be the quickest to the Exit. Only one player will escape and survive - so think fast!"
 permalink: false
 resources:
