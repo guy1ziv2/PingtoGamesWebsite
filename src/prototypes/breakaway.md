@@ -1,7 +1,7 @@
 ---
 title: "Breakaway"
 subtitle: "Use the race on the table to sort your hand."
-category: "Cooperative"
+category: "Competitive"
 players: "2–5 players"
 age: "8+"
 time: "30 minutes"
