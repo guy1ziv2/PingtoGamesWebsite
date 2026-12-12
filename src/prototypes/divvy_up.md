@@ -1,7 +1,7 @@
 ---
 title: "Divvy Up!"
 subtitle: "Cut-and-choose dice drafting for 2-5 players."
-category: "ComCompetitive"
+category: "Competitive"
 players: "2–5 players"
 time: "20 minutes"
 status: "Seeking publisher"
