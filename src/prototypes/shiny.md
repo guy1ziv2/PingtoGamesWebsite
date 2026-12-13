@@ -1,6 +1,6 @@
 ---
 title: "Shiny!"
-subtitle: "Cozy set collection for 2-5 players."
+subtitle: "Cozy card set collection for 2-5 players."
 category: "Competitive"
 players: "2–5 players"
 time: "20 minutes"
