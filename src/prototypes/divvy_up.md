@@ -11,6 +11,9 @@ cover: "/assets/prototypes/divvy_up/cover.png"
 summary: "Roll the 6 dice and split into pairs - where your neighbors' score sheets matter just as much as your own as they pick first, leaving you with the leftover pair. Simultaneously writes drafted numbers into scoring tracks—building matching pairs, triplets, ascending , descending and decreasing runs, while dodging penalty Mishaps that cost you points."
 permalink: false
 resources:
+  - label: "Sell Sheet"
+    url: "/assets/prototypes/divvy_up/sell_sheet.pdf"
+    icon: "📄"
   - label: "Rulebook"
     url: "/assets/prototypes/divvy_up/rulebook.pdf"
     icon: "📖"
