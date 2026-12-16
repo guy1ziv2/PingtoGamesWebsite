@@ -7,7 +7,7 @@ time: "20-30 minutes"
 status: "Seeking publisher"
 age: "8+"
 order: 7
-cover: "/assets/prototypes/iconhive/cover.png"
+cover: "/assets/prototypes/iconhive/cover.jpeg"
 summary: "IconHive is a cooperative visual association party game where players work together to expand a honeycomb grid by icons. Get into the head of the Queen Bee, debate, and decide how to allocate your worker bees - bees bid on the correct icon score points to the Hive!"
 permalink: false
 resources:
