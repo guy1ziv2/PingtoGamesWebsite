@@ -18,6 +18,6 @@ resources:
 #    url: "/assets/prototypes/crosswrite/rulebook.pdf"
 #    icon: "📖"
   - label: "Digital Prototype"
-    url: "https://screentop.gg/@pingtogames/PhonyExpert"
+    url: "https://screentop.gg/@pingtogames/Phony-Expert"
     icon: "🎮"    
 ---
