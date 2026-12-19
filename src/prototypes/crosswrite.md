@@ -1,6 +1,6 @@
 ---
 title: "CrossWrite"
-subtitle: "CDon’t solve crosswords. Make them!"
+subtitle: "Don’t solve crosswords. Make them!"
 category: "Competitive"
 players: "2–5 players"
 time: "45-60 minutes"
